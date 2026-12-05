@@ -32,6 +32,7 @@
 | [0498-diagonal-traverse](https://github.com/NVNATESH/LEETCODE/tree/main/0498-diagonal-traverse/) | Medium |
 | [0561-array-partition](https://github.com/NVNATESH/LEETCODE/tree/main/0561-array-partition/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/NVNATESH/LEETCODE/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [0648-replace-words](https://github.com/NVNATESH/LEETCODE/tree/main/0648-replace-words/) | Medium |
 | [0705-design-hashset](https://github.com/NVNATESH/LEETCODE/tree/main/0705-design-hashset/) | Easy |
 | [0706-design-hashmap](https://github.com/NVNATESH/LEETCODE/tree/main/0706-design-hashmap/) | Easy |
 | [0735-asteroid-collision](https://github.com/NVNATESH/LEETCODE/tree/main/0735-asteroid-collision/) | Medium |
@@ -116,6 +117,7 @@
 | [0268-missing-number](https://github.com/NVNATESH/LEETCODE/tree/main/0268-missing-number/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/NVNATESH/LEETCODE/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0454-4sum-ii](https://github.com/NVNATESH/LEETCODE/tree/main/0454-4sum-ii/) | Medium |
+| [0648-replace-words](https://github.com/NVNATESH/LEETCODE/tree/main/0648-replace-words/) | Medium |
 | [0705-design-hashset](https://github.com/NVNATESH/LEETCODE/tree/main/0705-design-hashset/) | Easy |
 | [0706-design-hashmap](https://github.com/NVNATESH/LEETCODE/tree/main/0706-design-hashmap/) | Easy |
 | [0833-find-and-replace-in-string](https://github.com/NVNATESH/LEETCODE/tree/main/0833-find-and-replace-in-string/) | Medium |
@@ -395,6 +397,7 @@
 | [0257-binary-tree-paths](https://github.com/NVNATESH/LEETCODE/tree/main/0257-binary-tree-paths/) | Easy |
 | [0344-reverse-string](https://github.com/NVNATESH/LEETCODE/tree/main/0344-reverse-string/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/NVNATESH/LEETCODE/tree/main/0424-longest-repeating-character-replacement/) | Medium |
+| [0648-replace-words](https://github.com/NVNATESH/LEETCODE/tree/main/0648-replace-words/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/NVNATESH/LEETCODE/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0833-find-and-replace-in-string](https://github.com/NVNATESH/LEETCODE/tree/main/0833-find-and-replace-in-string/) | Medium |
 | [0856-score-of-parentheses](https://github.com/NVNATESH/LEETCODE/tree/main/0856-score-of-parentheses/) | Medium |
@@ -769,4 +772,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/NVNATESH/LEETCODE/tree/main/1201-ugly-number-iii/) | Medium |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0648-replace-words](https://github.com/NVNATESH/LEETCODE/tree/main/0648-replace-words/) | Medium |
 <!---LeetCode Topics End-->
