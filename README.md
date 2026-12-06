@@ -134,6 +134,7 @@
 | [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/NVNATESH/LEETCODE/tree/main/2001-number-of-pairs-of-interchangeable-rectangles/) | Medium |
 | [2121-intervals-between-identical-elements](https://github.com/NVNATESH/LEETCODE/tree/main/2121-intervals-between-identical-elements/) | Medium |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/NVNATESH/LEETCODE/tree/main/2521-distinct-prime-factors-of-product-of-array/) | Medium |
+| [2531-make-number-of-distinct-characters-equal](https://github.com/NVNATESH/LEETCODE/tree/main/2531-make-number-of-distinct-characters-equal/) | Medium |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/NVNATESH/LEETCODE/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/NVNATESH/LEETCODE/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/NVNATESH/LEETCODE/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
@@ -188,6 +189,7 @@
 | [1748-sum-of-unique-elements](https://github.com/NVNATESH/LEETCODE/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/NVNATESH/LEETCODE/tree/main/1790-check-if-one-string-swap-can-make-strings-equal/) | Easy |
 | [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/NVNATESH/LEETCODE/tree/main/2001-number-of-pairs-of-interchangeable-rectangles/) | Medium |
+| [2531-make-number-of-distinct-characters-equal](https://github.com/NVNATESH/LEETCODE/tree/main/2531-make-number-of-distinct-characters-equal/) | Medium |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/NVNATESH/LEETCODE/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 | [3679-minimum-discards-to-balance-inventory](https://github.com/NVNATESH/LEETCODE/tree/main/3679-minimum-discards-to-balance-inventory/) | Medium |
 ## Math
@@ -419,6 +421,7 @@
 | [2120-execution-of-all-suffix-instructions-staying-in-a-grid](https://github.com/NVNATESH/LEETCODE/tree/main/2120-execution-of-all-suffix-instructions-staying-in-a-grid/) | Medium |
 | [2278-percentage-of-letter-in-string](https://github.com/NVNATESH/LEETCODE/tree/main/2278-percentage-of-letter-in-string/) | Easy |
 | [2288-apply-discount-to-prices](https://github.com/NVNATESH/LEETCODE/tree/main/2288-apply-discount-to-prices/) | Medium |
+| [2531-make-number-of-distinct-characters-equal](https://github.com/NVNATESH/LEETCODE/tree/main/2531-make-number-of-distinct-characters-equal/) | Medium |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/NVNATESH/LEETCODE/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/NVNATESH/LEETCODE/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/NVNATESH/LEETCODE/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
