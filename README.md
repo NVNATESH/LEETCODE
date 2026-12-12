@@ -75,6 +75,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/NVNATESH/LEETCODE/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2317-maximum-xor-after-operations](https://github.com/NVNATESH/LEETCODE/tree/main/2317-maximum-xor-after-operations/) | Medium |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/NVNATESH/LEETCODE/tree/main/2521-distinct-prime-factors-of-product-of-array/) | Medium |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/NVNATESH/LEETCODE/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
 | [2563-count-the-number-of-fair-pairs](https://github.com/NVNATESH/LEETCODE/tree/main/2563-count-the-number-of-fair-pairs/) | Medium |
 | [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/NVNATESH/LEETCODE/tree/main/2602-minimum-operations-to-make-all-array-elements-equal/) | Medium |
 | [2611-mice-and-cheese](https://github.com/NVNATESH/LEETCODE/tree/main/2611-mice-and-cheese/) | Medium |
@@ -141,6 +142,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/NVNATESH/LEETCODE/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/NVNATESH/LEETCODE/tree/main/2521-distinct-prime-factors-of-product-of-array/) | Medium |
 | [2531-make-number-of-distinct-characters-equal](https://github.com/NVNATESH/LEETCODE/tree/main/2531-make-number-of-distinct-characters-equal/) | Medium |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/NVNATESH/LEETCODE/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/NVNATESH/LEETCODE/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/NVNATESH/LEETCODE/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/NVNATESH/LEETCODE/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
@@ -292,6 +294,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/NVNATESH/LEETCODE/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/NVNATESH/LEETCODE/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/NVNATESH/LEETCODE/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/NVNATESH/LEETCODE/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
 | [2563-count-the-number-of-fair-pairs](https://github.com/NVNATESH/LEETCODE/tree/main/2563-count-the-number-of-fair-pairs/) | Medium |
 | [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/NVNATESH/LEETCODE/tree/main/2602-minimum-operations-to-make-all-array-elements-equal/) | Medium |
 ## Sorting
@@ -310,6 +313,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/NVNATESH/LEETCODE/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/NVNATESH/LEETCODE/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1968-array-with-elements-not-equal-to-average-of-neighbors](https://github.com/NVNATESH/LEETCODE/tree/main/1968-array-with-elements-not-equal-to-average-of-neighbors/) | Medium |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/NVNATESH/LEETCODE/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
 | [2563-count-the-number-of-fair-pairs](https://github.com/NVNATESH/LEETCODE/tree/main/2563-count-the-number-of-fair-pairs/) | Medium |
 | [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/NVNATESH/LEETCODE/tree/main/2602-minimum-operations-to-make-all-array-elements-equal/) | Medium |
 | [2611-mice-and-cheese](https://github.com/NVNATESH/LEETCODE/tree/main/2611-mice-and-cheese/) | Medium |
@@ -546,6 +550,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/NVNATESH/LEETCODE/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/NVNATESH/LEETCODE/tree/main/2208-minimum-operations-to-halve-array-sum/) | Medium |
 | [2216-minimum-deletions-to-make-array-beautiful](https://github.com/NVNATESH/LEETCODE/tree/main/2216-minimum-deletions-to-make-array-beautiful/) | Medium |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/NVNATESH/LEETCODE/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
 | [2611-mice-and-cheese](https://github.com/NVNATESH/LEETCODE/tree/main/2611-mice-and-cheese/) | Medium |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/NVNATESH/LEETCODE/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/NVNATESH/LEETCODE/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
