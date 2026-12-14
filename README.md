@@ -37,6 +37,7 @@
 | [0705-design-hashset](https://github.com/NVNATESH/LEETCODE/tree/main/0705-design-hashset/) | Easy |
 | [0706-design-hashmap](https://github.com/NVNATESH/LEETCODE/tree/main/0706-design-hashmap/) | Easy |
 | [0735-asteroid-collision](https://github.com/NVNATESH/LEETCODE/tree/main/0735-asteroid-collision/) | Medium |
+| [0769-max-chunks-to-make-sorted](https://github.com/NVNATESH/LEETCODE/tree/main/0769-max-chunks-to-make-sorted/) | Medium |
 | [0833-find-and-replace-in-string](https://github.com/NVNATESH/LEETCODE/tree/main/0833-find-and-replace-in-string/) | Medium |
 | [0846-hand-of-straights](https://github.com/NVNATESH/LEETCODE/tree/main/0846-hand-of-straights/) | Medium |
 | [0860-lemonade-change](https://github.com/NVNATESH/LEETCODE/tree/main/0860-lemonade-change/) | Easy |
@@ -307,6 +308,7 @@
 | [0324-wiggle-sort-ii](https://github.com/NVNATESH/LEETCODE/tree/main/0324-wiggle-sort-ii/) | Medium |
 | [0561-array-partition](https://github.com/NVNATESH/LEETCODE/tree/main/0561-array-partition/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/NVNATESH/LEETCODE/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [0769-max-chunks-to-make-sorted](https://github.com/NVNATESH/LEETCODE/tree/main/0769-max-chunks-to-make-sorted/) | Medium |
 | [0833-find-and-replace-in-string](https://github.com/NVNATESH/LEETCODE/tree/main/0833-find-and-replace-in-string/) | Medium |
 | [0846-hand-of-straights](https://github.com/NVNATESH/LEETCODE/tree/main/0846-hand-of-straights/) | Medium |
 | [1029-two-city-scheduling](https://github.com/NVNATESH/LEETCODE/tree/main/1029-two-city-scheduling/) | Medium |
@@ -498,6 +500,7 @@
 | [0234-palindrome-linked-list](https://github.com/NVNATESH/LEETCODE/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/NVNATESH/LEETCODE/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0735-asteroid-collision](https://github.com/NVNATESH/LEETCODE/tree/main/0735-asteroid-collision/) | Medium |
+| [0769-max-chunks-to-make-sorted](https://github.com/NVNATESH/LEETCODE/tree/main/0769-max-chunks-to-make-sorted/) | Medium |
 | [0856-score-of-parentheses](https://github.com/NVNATESH/LEETCODE/tree/main/0856-score-of-parentheses/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/NVNATESH/LEETCODE/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/NVNATESH/LEETCODE/tree/main/1021-remove-outermost-parentheses/) | Easy |
@@ -537,6 +540,7 @@
 | [0324-wiggle-sort-ii](https://github.com/NVNATESH/LEETCODE/tree/main/0324-wiggle-sort-ii/) | Medium |
 | [0561-array-partition](https://github.com/NVNATESH/LEETCODE/tree/main/0561-array-partition/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/NVNATESH/LEETCODE/tree/main/0678-valid-parenthesis-string/) | Medium |
+| [0769-max-chunks-to-make-sorted](https://github.com/NVNATESH/LEETCODE/tree/main/0769-max-chunks-to-make-sorted/) | Medium |
 | [0846-hand-of-straights](https://github.com/NVNATESH/LEETCODE/tree/main/0846-hand-of-straights/) | Medium |
 | [0860-lemonade-change](https://github.com/NVNATESH/LEETCODE/tree/main/0860-lemonade-change/) | Easy |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/NVNATESH/LEETCODE/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
@@ -815,6 +819,7 @@
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0769-max-chunks-to-make-sorted](https://github.com/NVNATESH/LEETCODE/tree/main/0769-max-chunks-to-make-sorted/) | Medium |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/NVNATESH/LEETCODE/tree/main/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array/) | Hard |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
