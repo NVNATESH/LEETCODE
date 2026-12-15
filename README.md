@@ -68,6 +68,7 @@
 | [1914-cyclically-rotating-a-grid](https://github.com/NVNATESH/LEETCODE/tree/main/1914-cyclically-rotating-a-grid/) | Medium |
 | [1968-array-with-elements-not-equal-to-average-of-neighbors](https://github.com/NVNATESH/LEETCODE/tree/main/1968-array-with-elements-not-equal-to-average-of-neighbors/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/NVNATESH/LEETCODE/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/NVNATESH/LEETCODE/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/NVNATESH/LEETCODE/tree/main/2001-number-of-pairs-of-interchangeable-rectangles/) | Medium |
 | [2121-intervals-between-identical-elements](https://github.com/NVNATESH/LEETCODE/tree/main/2121-intervals-between-identical-elements/) | Medium |
 | [2197-replace-non-coprime-numbers-in-array](https://github.com/NVNATESH/LEETCODE/tree/main/2197-replace-non-coprime-numbers-in-array/) | Hard |
@@ -343,6 +344,7 @@
 | [1260-shift-2d-grid](https://github.com/NVNATESH/LEETCODE/tree/main/1260-shift-2d-grid/) | Easy |
 | [1706-where-will-the-ball-fall](https://github.com/NVNATESH/LEETCODE/tree/main/1706-where-will-the-ball-fall/) | Medium |
 | [1914-cyclically-rotating-a-grid](https://github.com/NVNATESH/LEETCODE/tree/main/1914-cyclically-rotating-a-grid/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/NVNATESH/LEETCODE/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/NVNATESH/LEETCODE/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2614-prime-in-diagonal](https://github.com/NVNATESH/LEETCODE/tree/main/2614-prime-in-diagonal/) | Easy |
 | [2906-construct-product-matrix](https://github.com/NVNATESH/LEETCODE/tree/main/2906-construct-product-matrix/) | Medium |
@@ -695,6 +697,7 @@
 | [0547-number-of-provinces](https://github.com/NVNATESH/LEETCODE/tree/main/0547-number-of-provinces/) | Medium |
 | [0841-keys-and-rooms](https://github.com/NVNATESH/LEETCODE/tree/main/0841-keys-and-rooms/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/NVNATESH/LEETCODE/tree/main/1302-deepest-leaves-sum/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/NVNATESH/LEETCODE/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/NVNATESH/LEETCODE/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -707,6 +710,7 @@
 | [0547-number-of-provinces](https://github.com/NVNATESH/LEETCODE/tree/main/0547-number-of-provinces/) | Medium |
 | [0841-keys-and-rooms](https://github.com/NVNATESH/LEETCODE/tree/main/0841-keys-and-rooms/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/NVNATESH/LEETCODE/tree/main/1302-deepest-leaves-sum/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/NVNATESH/LEETCODE/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Binary Indexed Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
