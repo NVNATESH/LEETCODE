@@ -801,6 +801,7 @@
 | [0181-employees-earning-more-than-their-managers](https://github.com/NVNATESH/LEETCODE/tree/main/0181-employees-earning-more-than-their-managers/) | Easy |
 | [0184-department-highest-salary](https://github.com/NVNATESH/LEETCODE/tree/main/0184-department-highest-salary/) | Medium |
 | [0196-delete-duplicate-emails](https://github.com/NVNATESH/LEETCODE/tree/main/0196-delete-duplicate-emails/) | Easy |
+| [0595-big-countries](https://github.com/NVNATESH/LEETCODE/tree/main/0595-big-countries/) | Easy |
 ## Geometry
 | Problem Name | Difficulty |
 | ------- | ------- |
