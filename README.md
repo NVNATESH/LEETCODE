@@ -808,6 +808,7 @@
 | [0196-delete-duplicate-emails](https://github.com/NVNATESH/LEETCODE/tree/main/0196-delete-duplicate-emails/) | Easy |
 | [0584-find-customer-referee](https://github.com/NVNATESH/LEETCODE/tree/main/0584-find-customer-referee/) | Easy |
 | [0595-big-countries](https://github.com/NVNATESH/LEETCODE/tree/main/0595-big-countries/) | Easy |
+| [0596-classes-with-at-least-5-students](https://github.com/NVNATESH/LEETCODE/tree/main/0596-classes-with-at-least-5-students/) | Easy |
 ## Geometry
 | Problem Name | Difficulty |
 | ------- | ------- |
