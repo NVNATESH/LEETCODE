@@ -683,6 +683,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0133-clone-graph](https://github.com/NVNATESH/LEETCODE/tree/main/0133-clone-graph/) | Medium |
+| [0310-minimum-height-trees](https://github.com/NVNATESH/LEETCODE/tree/main/0310-minimum-height-trees/) | Medium |
 | [0547-number-of-provinces](https://github.com/NVNATESH/LEETCODE/tree/main/0547-number-of-provinces/) | Medium |
 | [0841-keys-and-rooms](https://github.com/NVNATESH/LEETCODE/tree/main/0841-keys-and-rooms/) | Medium |
 | [0997-find-the-town-judge](https://github.com/NVNATESH/LEETCODE/tree/main/0997-find-the-town-judge/) | Easy |
@@ -696,6 +697,7 @@
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/NVNATESH/LEETCODE/tree/main/0117-populating-next-right-pointers-in-each-node-ii/) | Medium |
 | [0133-clone-graph](https://github.com/NVNATESH/LEETCODE/tree/main/0133-clone-graph/) | Medium |
 | [0257-binary-tree-paths](https://github.com/NVNATESH/LEETCODE/tree/main/0257-binary-tree-paths/) | Easy |
+| [0310-minimum-height-trees](https://github.com/NVNATESH/LEETCODE/tree/main/0310-minimum-height-trees/) | Medium |
 | [0547-number-of-provinces](https://github.com/NVNATESH/LEETCODE/tree/main/0547-number-of-provinces/) | Medium |
 | [0841-keys-and-rooms](https://github.com/NVNATESH/LEETCODE/tree/main/0841-keys-and-rooms/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/NVNATESH/LEETCODE/tree/main/1302-deepest-leaves-sum/) | Medium |
@@ -708,6 +710,7 @@
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/NVNATESH/LEETCODE/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/NVNATESH/LEETCODE/tree/main/0117-populating-next-right-pointers-in-each-node-ii/) | Medium |
 | [0133-clone-graph](https://github.com/NVNATESH/LEETCODE/tree/main/0133-clone-graph/) | Medium |
+| [0310-minimum-height-trees](https://github.com/NVNATESH/LEETCODE/tree/main/0310-minimum-height-trees/) | Medium |
 | [0542-01-matrix](https://github.com/NVNATESH/LEETCODE/tree/main/0542-01-matrix/) | Medium |
 | [0547-number-of-provinces](https://github.com/NVNATESH/LEETCODE/tree/main/0547-number-of-provinces/) | Medium |
 | [0841-keys-and-rooms](https://github.com/NVNATESH/LEETCODE/tree/main/0841-keys-and-rooms/) | Medium |
@@ -844,4 +847,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1015-smallest-integer-divisible-by-k](https://github.com/NVNATESH/LEETCODE/tree/main/1015-smallest-integer-divisible-by-k/) | Medium |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0310-minimum-height-trees](https://github.com/NVNATESH/LEETCODE/tree/main/0310-minimum-height-trees/) | Medium |
 <!---LeetCode Topics End-->
