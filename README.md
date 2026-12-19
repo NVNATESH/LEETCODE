@@ -75,6 +75,7 @@
 | [2197-replace-non-coprime-numbers-in-array](https://github.com/NVNATESH/LEETCODE/tree/main/2197-replace-non-coprime-numbers-in-array/) | Hard |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/NVNATESH/LEETCODE/tree/main/2208-minimum-operations-to-halve-array-sum/) | Medium |
 | [2216-minimum-deletions-to-make-array-beautiful](https://github.com/NVNATESH/LEETCODE/tree/main/2216-minimum-deletions-to-make-array-beautiful/) | Medium |
+| [2255-count-prefixes-of-a-given-string](https://github.com/NVNATESH/LEETCODE/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/NVNATESH/LEETCODE/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/NVNATESH/LEETCODE/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2317-maximum-xor-after-operations](https://github.com/NVNATESH/LEETCODE/tree/main/2317-maximum-xor-after-operations/) | Medium |
@@ -450,6 +451,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/NVNATESH/LEETCODE/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/NVNATESH/LEETCODE/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2120-execution-of-all-suffix-instructions-staying-in-a-grid](https://github.com/NVNATESH/LEETCODE/tree/main/2120-execution-of-all-suffix-instructions-staying-in-a-grid/) | Medium |
+| [2255-count-prefixes-of-a-given-string](https://github.com/NVNATESH/LEETCODE/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
 | [2278-percentage-of-letter-in-string](https://github.com/NVNATESH/LEETCODE/tree/main/2278-percentage-of-letter-in-string/) | Easy |
 | [2288-apply-discount-to-prices](https://github.com/NVNATESH/LEETCODE/tree/main/2288-apply-discount-to-prices/) | Medium |
 | [2531-make-number-of-distinct-characters-equal](https://github.com/NVNATESH/LEETCODE/tree/main/2531-make-number-of-distinct-characters-equal/) | Medium |
