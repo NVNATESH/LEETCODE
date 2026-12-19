@@ -816,6 +816,7 @@
 | [0584-find-customer-referee](https://github.com/NVNATESH/LEETCODE/tree/main/0584-find-customer-referee/) | Easy |
 | [0595-big-countries](https://github.com/NVNATESH/LEETCODE/tree/main/0595-big-countries/) | Easy |
 | [0596-classes-with-at-least-5-students](https://github.com/NVNATESH/LEETCODE/tree/main/0596-classes-with-at-least-5-students/) | Easy |
+| [1741-find-total-time-spent-by-each-employee](https://github.com/NVNATESH/LEETCODE/tree/main/1741-find-total-time-spent-by-each-employee/) | Easy |
 ## Geometry
 | Problem Name | Difficulty |
 | ------- | ------- |
