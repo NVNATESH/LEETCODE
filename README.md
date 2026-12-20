@@ -114,6 +114,7 @@
 | [3903-smallest-stable-index-i](https://github.com/NVNATESH/LEETCODE/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/NVNATESH/LEETCODE/tree/main/3904-smallest-stable-index-ii/) | Medium |
 | [3917-count-indices-with-opposite-parity](https://github.com/NVNATESH/LEETCODE/tree/main/3917-count-indices-with-opposite-parity/) | Easy |
+| [4031-find-all-numbers-disappeared-in-an-array-ii](https://github.com/NVNATESH/LEETCODE/tree/main/4031-find-all-numbers-disappeared-in-an-array-ii/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -307,6 +308,7 @@
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/NVNATESH/LEETCODE/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
 | [2563-count-the-number-of-fair-pairs](https://github.com/NVNATESH/LEETCODE/tree/main/2563-count-the-number-of-fair-pairs/) | Medium |
 | [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/NVNATESH/LEETCODE/tree/main/2602-minimum-operations-to-make-all-array-elements-equal/) | Medium |
+| [4031-find-all-numbers-disappeared-in-an-array-ii](https://github.com/NVNATESH/LEETCODE/tree/main/4031-find-all-numbers-disappeared-in-an-array-ii/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -336,6 +338,7 @@
 | [3731-find-missing-elements](https://github.com/NVNATESH/LEETCODE/tree/main/3731-find-missing-elements/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NVNATESH/LEETCODE/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/NVNATESH/LEETCODE/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [4031-find-all-numbers-disappeared-in-an-array-ii](https://github.com/NVNATESH/LEETCODE/tree/main/4031-find-all-numbers-disappeared-in-an-array-ii/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
