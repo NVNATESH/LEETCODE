@@ -291,6 +291,7 @@
 | [2563-count-the-number-of-fair-pairs](https://github.com/NVNATESH/LEETCODE/tree/main/2563-count-the-number-of-fair-pairs/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/NVNATESH/LEETCODE/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/NVNATESH/LEETCODE/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [4030-check-ascii-palindromic](https://github.com/NVNATESH/LEETCODE/tree/main/4030-check-ascii-palindromic/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -464,6 +465,7 @@
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/NVNATESH/LEETCODE/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/NVNATESH/LEETCODE/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/NVNATESH/LEETCODE/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [4030-check-ascii-palindromic](https://github.com/NVNATESH/LEETCODE/tree/main/4030-check-ascii-palindromic/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -489,6 +491,7 @@
 | [2317-maximum-xor-after-operations](https://github.com/NVNATESH/LEETCODE/tree/main/2317-maximum-xor-after-operations/) | Medium |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/NVNATESH/LEETCODE/tree/main/3304-find-the-k-th-character-in-string-game-i/) | Easy |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/NVNATESH/LEETCODE/tree/main/3513-number-of-unique-xor-triplets-i/) | Medium |
+| [4030-check-ascii-palindromic](https://github.com/NVNATESH/LEETCODE/tree/main/4030-check-ascii-palindromic/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
