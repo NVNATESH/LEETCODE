@@ -71,6 +71,7 @@
 | [1979-find-greatest-common-divisor-of-array](https://github.com/NVNATESH/LEETCODE/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/NVNATESH/LEETCODE/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/NVNATESH/LEETCODE/tree/main/2001-number-of-pairs-of-interchangeable-rectangles/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/NVNATESH/LEETCODE/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2121-intervals-between-identical-elements](https://github.com/NVNATESH/LEETCODE/tree/main/2121-intervals-between-identical-elements/) | Medium |
 | [2197-replace-non-coprime-numbers-in-array](https://github.com/NVNATESH/LEETCODE/tree/main/2197-replace-non-coprime-numbers-in-array/) | Hard |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/NVNATESH/LEETCODE/tree/main/2208-minimum-operations-to-halve-array-sum/) | Medium |
@@ -530,6 +531,7 @@
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/NVNATESH/LEETCODE/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/NVNATESH/LEETCODE/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1717-maximum-score-from-removing-substrings](https://github.com/NVNATESH/LEETCODE/tree/main/1717-maximum-score-from-removing-substrings/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/NVNATESH/LEETCODE/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2197-replace-non-coprime-numbers-in-array](https://github.com/NVNATESH/LEETCODE/tree/main/2197-replace-non-coprime-numbers-in-array/) | Hard |
 | [2216-minimum-deletions-to-make-array-beautiful](https://github.com/NVNATESH/LEETCODE/tree/main/2216-minimum-deletions-to-make-array-beautiful/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/NVNATESH/LEETCODE/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
@@ -861,6 +863,7 @@
 | ------- | ------- |
 | [0769-max-chunks-to-make-sorted](https://github.com/NVNATESH/LEETCODE/tree/main/0769-max-chunks-to-make-sorted/) | Medium |
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/NVNATESH/LEETCODE/tree/main/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/NVNATESH/LEETCODE/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
 | ------- | ------- |
