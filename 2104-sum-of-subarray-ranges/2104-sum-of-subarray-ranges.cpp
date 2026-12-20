@@ -3,6 +3,7 @@ public:
     long long subArrayRanges(vector<int>& nums) {
         long long ans = 0;
         stack<int> mx, mn;
+        long long res = 0;
         int n = nums.size();
         for(int i = 0;i<=n;i++){
             while(!mx.empty() && (i==n || nums[mx.top()] <= nums[i])){
