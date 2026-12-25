@@ -226,6 +226,7 @@
 | [0390-elimination-game](https://github.com/NVNATESH/LEETCODE/tree/main/0390-elimination-game/) | Medium |
 | [0486-predict-the-winner](https://github.com/NVNATESH/LEETCODE/tree/main/0486-predict-the-winner/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/NVNATESH/LEETCODE/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/NVNATESH/LEETCODE/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0779-k-th-symbol-in-grammar](https://github.com/NVNATESH/LEETCODE/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
 | [0829-consecutive-numbers-sum](https://github.com/NVNATESH/LEETCODE/tree/main/0829-consecutive-numbers-sum/) | Hard |
 | [0836-rectangle-overlap](https://github.com/NVNATESH/LEETCODE/tree/main/0836-rectangle-overlap/) | Easy |
@@ -489,6 +490,7 @@
 | [0268-missing-number](https://github.com/NVNATESH/LEETCODE/tree/main/0268-missing-number/) | Easy |
 | [0338-counting-bits](https://github.com/NVNATESH/LEETCODE/tree/main/0338-counting-bits/) | Easy |
 | [0371-sum-of-two-integers](https://github.com/NVNATESH/LEETCODE/tree/main/0371-sum-of-two-integers/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/NVNATESH/LEETCODE/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0779-k-th-symbol-in-grammar](https://github.com/NVNATESH/LEETCODE/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
 | [1310-xor-queries-of-a-subarray](https://github.com/NVNATESH/LEETCODE/tree/main/1310-xor-queries-of-a-subarray/) | Medium |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/NVNATESH/LEETCODE/tree/main/1318-minimum-flips-to-make-a-or-b-equal-to-c/) | Medium |
@@ -720,6 +722,7 @@
 | [0257-binary-tree-paths](https://github.com/NVNATESH/LEETCODE/tree/main/0257-binary-tree-paths/) | Easy |
 | [0310-minimum-height-trees](https://github.com/NVNATESH/LEETCODE/tree/main/0310-minimum-height-trees/) | Medium |
 | [0547-number-of-provinces](https://github.com/NVNATESH/LEETCODE/tree/main/0547-number-of-provinces/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/NVNATESH/LEETCODE/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0841-keys-and-rooms](https://github.com/NVNATESH/LEETCODE/tree/main/0841-keys-and-rooms/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/NVNATESH/LEETCODE/tree/main/1302-deepest-leaves-sum/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/NVNATESH/LEETCODE/tree/main/1992-find-all-groups-of-farmland/) | Medium |
@@ -734,6 +737,7 @@
 | [0310-minimum-height-trees](https://github.com/NVNATESH/LEETCODE/tree/main/0310-minimum-height-trees/) | Medium |
 | [0542-01-matrix](https://github.com/NVNATESH/LEETCODE/tree/main/0542-01-matrix/) | Medium |
 | [0547-number-of-provinces](https://github.com/NVNATESH/LEETCODE/tree/main/0547-number-of-provinces/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/NVNATESH/LEETCODE/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0841-keys-and-rooms](https://github.com/NVNATESH/LEETCODE/tree/main/0841-keys-and-rooms/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/NVNATESH/LEETCODE/tree/main/1302-deepest-leaves-sum/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/NVNATESH/LEETCODE/tree/main/1992-find-all-groups-of-farmland/) | Medium |
